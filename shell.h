@@ -14,4 +14,6 @@ extern char **environ;
 
 char **split_line(char *line);
 int handle_builtin(char **args);
+char *find_path(char *cmd);
+
 #endif
